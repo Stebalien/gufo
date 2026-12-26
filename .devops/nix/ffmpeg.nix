@@ -53,8 +53,6 @@
   withFontconfig = false;
   withFreetype = false;
   withFribidi = false;
-  withGmp = false;
-  withGnutls = false;
   withHarfbuzz = false;
   withMp3lame = false;
   withNvcodec = false;
